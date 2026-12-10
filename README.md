@@ -20,6 +20,12 @@ bunx package-my-work
 yarn dlx package-my-work
 ```
 
+Or with the [skills CLI](https://github.com/vercel-labs/skills), which can install it for other agents too:
+
+```bash
+npx skills add BearerOP/package-my-work
+```
+
 To install it for one project instead (in `./.claude/skills`, so it can be committed and shared with a team):
 
 ```bash
