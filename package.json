@@ -1,6 +1,6 @@
 {
   "name": "package-my-work",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Claude Code skill that turns UI work into a short, crisp, shareable clip. This package installs the skill and runs its recorder.",
   "type": "module",
   "bin": {
